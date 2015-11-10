@@ -35,4 +35,4 @@ for
 
 
 ### References
-* JavaScript 各种遍历方式详解#http://www.codeceo.com/article/javascript-traversal.html
+* JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
