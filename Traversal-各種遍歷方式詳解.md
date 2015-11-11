@@ -36,7 +36,7 @@ for
 
 for in
 ---
-`for(var item in arr|obj){}` 可以用于遍历数组和对象
+`for(var item in arr|obj){}`可以用於遍曆數組和對象
 - 遍歷數組時，item表示索引值，arr示當前索引值對應的元素 arr[item]
 - 遍歷對象時，item表示key值，arr表示key值對應的value值 obj[item]
 ```js
