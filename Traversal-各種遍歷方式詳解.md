@@ -34,8 +34,8 @@ for
 
 
 
-##### for in
-
+for in
+---
 `for(var item in arr|obj){}` 可以用于遍历数组和对象
 - 遍历数组时，item表示索引值，arr表示当前索引值对应的元素   arr[item]
 - 遍历对象时，item表示key值，arr表示key值对应的value值   obj[item]
