@@ -37,15 +37,15 @@ for
 for in
 ---
 `for(var item in arr|obj){}` 可以用于遍历数组和对象
-- 遍历数组时，item表示索引值，arr表示当前索引值对应的元素   arr[item]
-- 遍历对象时，item表示key值，arr表示key值对应的value值   obj[item]
+- 遍歷數組時，item表示索引值，arr示當前索引值對應的元素 arr[item]
+- 遍歷對象時，item表示key值，arr表示key值對應的value值 obj[item]
 ```js
 (function() {
     for(var i in demoArr) {
         if (i == 2) {
-            return; // 函数执行被终止
-            // break;  // 循环被终止
-            // continue;  // 循环被跳过
+            return; // 函數執行被終止
+            // break;  // 循環被終止
+            // continue;  // 循環被跳過
         };
         console.log('demoArr['+ i +']:' + demoArr[i]);
     }
