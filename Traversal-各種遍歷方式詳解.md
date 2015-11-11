@@ -34,5 +34,40 @@ for
 
 
 
+##### for in
+
+`for(var item in arr|obj){}` 可以用于遍历数组和对象
+- 遍历数组时，item表示索引值，arr表示当前索引值对应的元素   arr[item]
+- 遍历对象时，item表示key值，arr表示key值对应的value值   obj[item]
+```js
+(function() {
+    for(var i in demoArr) {
+        if (i == 2) {
+            return; // 函数执行被终止
+            // break;  // 循环被终止
+            // continue;  // 循环被跳过
+        };
+        console.log('demoArr['+ i +']:' + demoArr[i]);
+    }
+    console.log('-------------');
+})();
+```
+關於`for in`，有以下幾點需要注意：
+- 在for循環與for in循環中，`i`值都會在循環結束之後保留下來。因此使用函數自執行的方式避免。。
+- 使用return，break，continue跳出循環都與for循環一致，不過關於return需要注意，在函數體中，return表示函數執行終止，就算是循環外面的代碼，也不再繼續往下執行。而break僅僅只是終止循環，後面的代碼會繼續執行。
+```js
+function res() {
+    var demoArr = ['Javascript', 'Gulp', 'CSS3', 'Grunt', 'jQuery', 'angular'];
+
+    for(var item in demoArr) {
+        if (item == 2) {
+            return;
+        };
+        console.log(item, demoArr[item]);
+    }
+    console.log('desc', 'function res'); //不會執行
+}
+```
+
 ### References
 * JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
