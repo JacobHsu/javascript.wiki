@@ -69,5 +69,9 @@ function res() {
 }
 ```
 
+##### do/while
+當使用`continue`時，如果你將i++放在了後面，那麼i++的值將一直不會改變，最後陷入死循環。因此使用do/while一定要小心謹慎一點。
+> 不建議使用do/while的方式來遍歷數組
+
 ### References
 * JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
