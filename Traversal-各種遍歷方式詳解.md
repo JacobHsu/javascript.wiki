@@ -69,6 +69,27 @@ function res() {
 }
 ```
 
+
+forEach
+---
+`demoArr.forEach(function(arg) {})`
+參數arg表示數組每一項的元素，實例如下
+```js
+demoArr.forEach(function(e) {
+    if (e == 'CSS3') {
+        return;  // 循環被跳過
+        // break;   // 報錯
+        // continue;// 報錯
+    };
+    console.log(e);
+})
+```
+具體有以下需要注意的地方
+- forEach無法遍歷對象(Object)
+- forEach無法在IE中使用,firefox和chrome實現了該方法
+- forEach無法使用break,continue跳出循環,使用return時,效果和在for循環中使用continue一致(循環被跳過)
+
+
 ##### do/while
 當使用`continue`時，如果你將i++放在了後面，那麼i++的值將一直不會改變，最後陷入死循環。因此使用do/while一定要小心謹慎一點。
 > 不建議使用do/while的方式來遍歷數組
