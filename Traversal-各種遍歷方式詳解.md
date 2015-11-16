@@ -94,6 +94,30 @@ demoArr.forEach(function(e) {
 當使用`continue`時，如果你將i++放在了後面，那麼i++的值將一直不會改變，最後陷入死循環。因此使用do/while一定要小心謹慎一點。
 > 不建議使用do/while的方式來遍歷數組
 
+
+$.each
+---
+`$.each(demoArr|demoObj, function(e, ele))`
+可以用來遍歷數組和對象，其中e表示索引值或者key值，ele表示value值
+```js
+$.each(demoArr, function(e, ele) {
+    console.log(e, ele);
+})
+```
+輸出為
+```js
+0 "Javascript"
+1 "Gulp"
+2 "CSS3"
+3 "Grunt"
+4 "jQuery"
+5 "angular"
+```
+需要注意的地方
+- 使用`return` 或者`return true`為跳過一次循環，繼續執行後面的循環
+- 使用`return false`為終止循環的執行，但是並不終止函數執行
+- 無法使用break與continue來跳過循環
+
 ### References
 * JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
 * 完整实例 #https://github.com/yangbo5207/front-end-road/tree/master/16.各种遍历详解
