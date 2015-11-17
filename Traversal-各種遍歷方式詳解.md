@@ -85,7 +85,7 @@ demoArr.forEach(function(e) {
 })
 ```
 具體有以下需要注意的地方
-- forEach無法遍歷對象(Object)
+- forEach**無法遍歷對象(Object)**
 - forEach無法在IE中使用,firefox和chrome實現了該方法
 - forEach無法使用break,continue跳出循環,使用return時,效果和在for循環中使用continue一致(循環被跳過)
 
@@ -117,6 +117,25 @@ $.each(demoArr, function(e, ele) {
 - 使用`return` 或者`return true`為跳過一次循環，繼續執行後面的循環
 - 使用`return false`為終止循環的執行，但是並不終止函數執行
 - 無法使用break與continue來跳過循環
+
+
+遍歷DOMList
+---
+$(selecter).each
+專門用來遍歷DOMList
+```js
+$('.list li').each(function(i, ele) {
+    console.log(i, ele);
+    // console.log(this == ele); // true
+    $(this).html(i);
+    if ($(this).attr('data-item') == 'do') {
+        $(this).html('data-item: do');
+    };
+})
+```
+- i: 序列值ele: 只當前被遍歷的DOM元素
+- this 當前被遍歷的DOM元素，不能調用jQuery方法
+- $(this) == $(ele) 當前被遍曆元素的jquery對象，可以調用jquery的方法進行dom操作
 
 ### References
 * JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
