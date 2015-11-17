@@ -121,7 +121,7 @@ $.each(demoArr, function(e, ele) {
 
 遍歷DOMList
 ---
-$(selecter).each
+`$(selecter).each`
 專門用來遍歷DOMList
 ```js
 $('.list li').each(function(i, ele) {
