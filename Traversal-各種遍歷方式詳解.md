@@ -138,7 +138,7 @@ $('.list li').each(function(i, ele) {
 - $(this) == $(ele) 當前被遍曆元素的jquery對象，可以調用jquery的方法進行dom操作
 
 
-在使用 `for in 遍歷nodeList時,需要將nodeList轉換為數組
+在使用 `for in` 遍歷nodeList時,需要將nodeList轉換為數組
 ```
 var domList = document.getElementsByClassName('its');
 var res = [].slice.call(domList);
