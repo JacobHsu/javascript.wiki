@@ -137,6 +137,14 @@ $('.list li').each(function(i, ele) {
 - this 當前被遍歷的DOM元素，不能調用jQuery方法
 - $(this) == $(ele) 當前被遍曆元素的jquery對象，可以調用jquery的方法進行dom操作
 
+
+在使用 `for in 遍歷nodeList時,需要將nodeList轉換為數組
+```
+var domList = document.getElementsByClassName('its');
+var res = [].slice.call(domList);
+for(var item in res) {}
+```
+
 ### References
 * JavaScript 各种遍历方式详解 #http://www.codeceo.com/article/javascript-traversal.html
 * 完整实例 #https://github.com/yangbo5207/front-end-road/tree/master/16.各种遍历详解
