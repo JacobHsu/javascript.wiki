@@ -1,1 +1,7 @@
 Welcome to the JavaScript wiki!
+
+
+### domready VS onload
+
+domReady表示dom樹加載完畢執行,而不包括圖片,iframe,flash等元素,只要dom標籤加載完畢則運行;
+onload表示當頁面所有元素加載完畢後才執行,所以頁面圖片越多onload距離執行的時間越慢;
