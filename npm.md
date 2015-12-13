@@ -9,3 +9,5 @@
 `bower -v`  
 
 [grunt](http://gruntjs.com/)  自動化  
+`npm install -g grunt-cli`  
+`grunt`  
