@@ -1,0 +1,6 @@
+[array.join(separator)](https://www.safaribooksonline.com/library/view/javascript-the-good/9780596517748/ch08.html)
+```js
+var a = ['a', 'b', 'c'];
+a.push('d');
+var c = a.join('');    // c is 'abcd';
+```
