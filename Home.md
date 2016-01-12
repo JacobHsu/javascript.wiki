@@ -9,3 +9,6 @@ onload表示當頁面所有元素加載完畢後才執行,所以頁面圖片越�
 
 ### QA
 [How to get file name without extension in file upload ?] (http://stackoverflow.com/questions/20323999/how-to-get-file-name-without-extension-in-file-upload-using-java-script)  
+
+### void 
+In many languages, void is a type that has no values. In JavaScript, void is an operator that takes an operand and returns undefined. This is not useful, and it is very confusing. Avoid void.
