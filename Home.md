@@ -1,6 +1,6 @@
 Welcome to the JavaScript wiki!
 
-JavaScript is a loosely typed dynamic-object language,  
+JavaScript is a loosely typed dynamic-object language.  
 
 
 ### domready VS onload  
