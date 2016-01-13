@@ -20,3 +20,10 @@ The JavaScript Task Runner
 
 `npm install -g grunt-cli`  
 `grunt`  
+
+
+[lodash](https://lodash.com/)
+---
+A modern JavaScript utility library delivering consistency, modularity, performance, & extras.  
+
+`npm install lodash`
