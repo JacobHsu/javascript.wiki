@@ -16,3 +16,14 @@ onload表示當頁面所有元素加載完畢後才執行,所以頁面圖片越�
 In many languages, void is a type that has no values. In JavaScript, void is an operator that takes an operand and returns undefined. This is not useful, and it is very confusing. Avoid void.
 
 In most C-like languages, void is a type. In JavaScript, void is a prefix operator that always returns undefined. JSLint does not expect to see void because it is confusing and not very useful.
+
+
+### hashtag
+
+[How do I get the value after hash (#) ](http://stackoverflow.com/questions/11662693/how-do-i-get-the-value-after-hash-from-a-url-using-jquery)
+
+```js
+if(window.location.hash) {
+   vm.idSelected = window.location.hash.substring(1);
+}
+```
