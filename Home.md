@@ -21,7 +21,7 @@ In most C-like languages, void is a type. In JavaScript, void is a prefix operat
 ### hashtag
 
 [How do I get the value after hash (#) ](http://stackoverflow.com/questions/11662693/how-do-i-get-the-value-after-hash-from-a-url-using-jquery)
-
+url/page#:id
 ```js
 if(window.location.hash) {
    vm.idSelected = window.location.hash.substring(1);
