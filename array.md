@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/tooto1985/js-array-operations/master/main.jpg)
+![js-array-operations](https://raw.githubusercontent.com/tooto1985/js-array-operations/master/main.jpg)
 
 [array.join(separator)](https://www.safaribooksonline.com/library/view/javascript-the-good/9780596517748/ch08.html)
 ```js
