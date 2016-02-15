@@ -3,3 +3,5 @@
 [Eloquent JavaScript](http://eloquentjavascript.net/)  
 
 [Programming JavaScript Applications](http://chimera.labs.oreilly.com/books/1234000000262/index.html) 
+
+[JavaScript Promise](http://liubin.org/promises-book/)
