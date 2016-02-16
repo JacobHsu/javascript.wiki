@@ -1,7 +1,7 @@
 Welcome to the JavaScript wiki!
 
 JavaScript is a loosely typed dynamic-object language.  
-
+There are six basic types of values in JavaScript: numbers, strings, Booleans, objects, functions, and undefined values.
 
 ### domready VS onload  
 
