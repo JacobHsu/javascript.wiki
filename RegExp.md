@@ -21,3 +21,59 @@ function maskify(cc) {
 }
 ```
 Test.assertEquals(maskify('4556364607935616'), '############5616');
+
+
+
+Your task is to figure out whether the Philippines is at war or not given a string of English letters. If in this string all letters of word "blue" in the exact order appear before all letters of string "red" in the exact order, than the Philippines is "FREE" and doesn't have to fight. Otherwise it is at "WAR".
+
+```
+var str= 'XCVcRebludcEXBDlXxuECVCD';
+ console.log( colorOfOurFlag(str) );
+
+function colorOfOurFlag(words) {
+  console.log(words);
+  
+  var swords = words.toLowerCase();  
+  var str =  swords.replace(/c|v/g, 'x');
+  console.log(str);  
+  
+  var patt_red= /d/g; 
+  var res, regexp;
+  while(patt_red.test(str)===true) 
+  {
+    
+    res = str.substring(0, patt_red.lastIndex);
+    regexp =/r.*e.*d/;
+    var res_indexOf =res.match(regexp);
+    
+    if(res_indexOf!=null) {
+      console.log( res_indexOf.toString(), "d:" + patt_red.lastIndex );
+      break;
+    }
+  }
+  
+  
+  var patt_blue= /e/g; 
+
+  while(patt_blue.test(str)===true) 
+  {
+    
+    res = str.substring(0, patt_blue.lastIndex);
+    regexp =/b.*e/;
+    var blue_indexOf =res.match(regexp);
+    
+    if(blue_indexOf!=null) {
+      console.log( blue_indexOf.toString() , "e:"+patt_blue.lastIndex );
+      break;
+    }
+       
+  }
+  
+  if(patt_blue.lastIndex < patt_red.lastIndex)
+    return "FREE";
+  else
+    return "WAR";
+ 
+
+}
+```
