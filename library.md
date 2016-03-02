@@ -1,0 +1,1 @@
+[GoJS](http://gojs.net/latest/learn/index.html) is a JavaScript library for implementing interactive diagrams. This page will show you the essentials of using GoJS.
