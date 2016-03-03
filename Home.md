@@ -35,3 +35,6 @@ if(window.location.hash) {
 Order is essential  
 Load in parallel  
 DOM 顺序即执行顺序  
+
+
+CommonJS module system like browserify or webpack. 
