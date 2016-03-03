@@ -27,3 +27,11 @@ if(window.location.hash) {
    vm.idSelected = window.location.hash.substring(1);
 }
 ```
+
+
+
+#Script Tags
+
+Order is essential
+Load in parallel
+DOM 顺序即执行顺序
