@@ -32,6 +32,6 @@ if(window.location.hash) {
 
 #Script Tags
 
-Order is essential
-Load in parallel
-DOM 顺序即执行顺序
+Order is essential  
+Load in parallel  
+DOM 顺序即执行顺序  
