@@ -20,3 +20,9 @@ console.log(oneWeekAgo);
 ```
 2016-03-17  
 2016-03-10  
+
+```
+var res = nowDate.toISOString().slice(0,10).replace(/-/g,"");
+console.log(res);
+```
+20160317  
