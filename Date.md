@@ -7,3 +7,12 @@ console.log(result);
 ```
 
 2016-03-17 09:14:12
+
+
+```
+var oneWeekAgo = new Date();
+oneWeekAgo.setDate(oneWeekAgo.getDate() - 7);
+
+console.log(oneWeekAgo.toLocaleDateString());
+```
+2016-03-10
