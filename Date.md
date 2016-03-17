@@ -10,9 +10,13 @@ console.log(result);
 
 
 ```
-var oneWeekAgo = new Date();
-oneWeekAgo.setDate(oneWeekAgo.getDate() - 7);
+var nowDate = new Date();
+var today =  nowDate.toLocaleDateString();
+    nowDate.setDate(nowDate.getDate() - 7);
+var oneWeekAgo =  nowDate.toLocaleDateString(); 
 
-console.log(oneWeekAgo.toLocaleDateString());
+console.log(today);
+console.log(oneWeekAgo);
 ```
-2016-03-10
+2016-03-17  
+2016-03-10  
