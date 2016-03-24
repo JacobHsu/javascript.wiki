@@ -1,11 +1,11 @@
 sort by key   
 ```
-msg = { word: 'page', index: 5};
-msg = { word: 'action', index: 4};
+result = { word: 'page', index: 5};
+result = { word: 'action', index: 4};
 ```
 
 ```
-  JSON.parse(msg, function(k, v) {
+  JSON.parse(jData, function(k, v) {
 
     var result =  translate(k, v);
     if(result){
