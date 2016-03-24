@@ -6,3 +6,16 @@ var a = ['a', 'b', 'c'];
 a.push('d');
 var c = a.join('');    // c is 'abcd';
 ```
+
+
+[sort by key](http://stackoverflow.com/questions/16607557/javascript-perform-join-on-value-in-object-array)  
+
+```
+  {name: "Joe", age: 22},
+  {name: "Kevin", age: 24},
+  {name: "Peter", age: 21}
+].map(function(elem){
+    return elem.name;
+}).join(",");
+```
+Joe,Kevin,Peter
