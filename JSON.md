@@ -19,3 +19,10 @@
   "string": "Hello World"
 }
 ```
+
+
+json string to object   
+`JSON.parse( )`
+
+json object to string  
+`JSON.stringify(oData)`
