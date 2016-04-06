@@ -3,6 +3,30 @@ Welcome to the JavaScript wiki!
 JavaScript is a loosely typed dynamic-object language.  
 There are six basic types of values in JavaScript: `numbers, strings, Booleans, objects, functions, and undefined values`.
 
+
+避免
+--
+總是用 `===` 和 `!==` 運算子來比較，可以同時比較運算式的型別跟值
+(**比較變數時會隱含型別轉換** `false==0` 或`""==0`傳true)
+
+不要使用 `new Object()` 應使用簡單而且更可靠的物件實字 `var car = {goes:"far"}`
+(不需要作用域的判斷)
+
+避免無區塊敘述 {}
+
+http://ithelp.ithome.com.tw/question/10106611
+很明顯的是方法一的作法比較優，因為程式碼較短，而且一目了然。方法一另一個優點是它不需要作用域的判斷，因為它不需要從呼叫Object()時的作用域，一路向外查詢整個作用域錬，直到找到全域的Object建構式。
+
+如果傳遞給Object()建構式的參數是動態的，只有執行期才能知道的時候，那麼不確定性相更形增加，因為我們實不知程式在運行時所產生的物件是字串，數字或甚至是function等，徒增加編程的困擾。
+
+所以結論就是：
+
+不要使用 `new Object()`
+
+
+應該使用較簡單，而且更可靠的物件實字替代之。
+
+
 ### domready VS onload  
 
 domReady表示dom樹加載完畢執行,而不包括圖片,iframe,flash等元素,只要dom標籤加載完畢則運行;  
