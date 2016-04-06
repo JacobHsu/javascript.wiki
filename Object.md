@@ -1,9 +1,10 @@
-[Is object empty?](http://stackoverflow.com/questions/4994201/is-object-empty)  
+[Is an Object Empty?](https://bencollier.net/2011/04/javascript-is-an-object-empty/)  
 ```
-    // Assume if it has a length property with a non-zero value
-    // that that property is correct.
-    if (obj.length > 0)    return false;
-    if (obj.length === 0)  return true;
+var obj = {};
+Object.getOwnPropertyNames(obj).length === 0; //true
+ 
+obj = {'not' : 'empty'};
+Object.getOwnPropertyNames(obj).length === 0; //false
 ```
 
 sort by key   
