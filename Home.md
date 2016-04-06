@@ -3,6 +3,10 @@ Welcome to the JavaScript wiki!
 JavaScript is a loosely typed dynamic-object language.  
 There are six basic types of values in JavaScript: `numbers, strings, Booleans, objects, functions, and undefined values`.
 
+HTTP請求是昂貴的 (合併Scripts提升頁面載入)  
+DOM存取是昂貴的 (更新次數要少)  
+CDN (內容配送網路)  
+
 
 避免
 --
