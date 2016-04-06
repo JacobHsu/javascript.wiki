@@ -1,0 +1,82 @@
+嚴格模式
+```
+function my(){
+    'use strict'
+}
+```
+
+匿名函式
+```
+var add = function(a,b){
+    return a+b;
+};
+```
+具名函式
+
+```
+var add = function add(a,b){
+    return a+b;
+};
+```
+
+立即函式
+
+提供初始階段後便不再需要的一次性工作
+```
+(function(){
+    var day =['Sun','Mon','Tue'],
+    today = new Date();
+}())'
+```
+如果沒有包在立即函式，那麼變數day today會變全域變數 在初始後殘留
+不應傳遞太多參數給立即函式
+優點 幫助你將一堆運算子包裝起來，又不必留下任何全域變數
+
+設定值物件
+```
+var conf = {
+    username:"jacob",
+    first:"Hsu",
+    last:"Jacob"
+};
+addPerson(conf);
+```
+currying化 用現有函式加上部分參數產生新的函式
+currying時機 呼叫某函數 傳入大多數參數相同
+可以用部分應用的方式，傳送一些參數給函式，並動態產生新的函式
+新的函式幫保留重複的參數
+
+```
+function add(x,y){
+ return x+y;
+}
+//curry 此函式，可以得到一個新的
+var newadd = shonfinkelize(add,5);
+newadd(4); //9
+```
+
+#函數聲明 VS 函數表達式
+```
+function add(a,b)
+console.log(num) //result
+function add(a,b) {} //函數聲明 前方可以調用
+
+```
+```
+var add
+console.log(num) // error
+var add = function(a,b){};// 函數表達式
+```
+
+作用域 聲明寫在for裡面和外面其實是沒有差別的
+```
+(function(){//變函數表達式 而非函數聲明
+	var a,b; //變局部變量
+})();
+
+!function() { //變函數表達式 而非函數聲明
+  var a,b; //變局部變量
+}();
+```
+
+```
