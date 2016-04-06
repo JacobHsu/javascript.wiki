@@ -30,6 +30,18 @@ http://ithelp.ithome.com.tw/question/10106611
 
 更好的方法
 ---
+
+經驗法則，永遠用var宣告變數  
+永遠應加上大括號並將左括號置於同一行，就算僅有一行
+函式表示式總式加上分號
+可重複利用的成員，例如方法，都應該放原型裡
+`` Person.prototype.say = function(){
+    return "I am"+this.name;
+}``
+
+Script元素(合併好)放頁面最尾端 (Script元素會阻擋網頁逐步下載)
+
+
 字串轉型數值
 ```
 Number("08") //8
