@@ -27,6 +27,16 @@ http://ithelp.ithome.com.tw/question/10106611
 應該使用較簡單，而且更可靠的物件實字替代之。
 
 
+
+更好的方法
+---
+字串轉型數值
+```
+Number("08") //8
+```
+pareseInt() 多了 解析字串
+
+
 ### domready VS onload  
 
 domReady表示dom樹加載完畢執行,而不包括圖片,iframe,flash等元素,只要dom標籤加載完畢則運行;  
