@@ -26,3 +26,11 @@ var res = nowDate.toISOString().slice(0,10).replace(/-/g,"");
 console.log(res);
 ```
 20160317  
+
+
+
+```
+var nowDate = new Date();
+console.log(nowDate.toLocaleTimeString() );
+```
+下午2:58:53
