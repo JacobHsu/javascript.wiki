@@ -70,6 +70,17 @@ function res() {
 ```
 
 
+
+每輪迴圈均把**物件**給另一特性名稱字串，指派給**變數**
+```
+for (myvar in obj){
+   if(obj).hasOwnProperty(myvar){ //判斷特性名稱是否為物件的成員
+	...
+    }
+}
+```
+
+
 forEach
 ---
 `demoArr.forEach(function(arg) {})`
