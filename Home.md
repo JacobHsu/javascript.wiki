@@ -32,6 +32,10 @@ http://ithelp.ithome.com.tw/question/10106611
 ---
 
 經驗法則，永遠用var宣告變數  
+
+JSLint 不期待看到 `new Object` 請改用`{}`
+JSLint 不期待看到 `new Array`  請改用`[]`
+
 永遠應加上大括號並將左括號置於同一行，就算僅有一行
 函式表示式總式加上分號
 可重複利用的成員，例如方法，都應該放原型裡
