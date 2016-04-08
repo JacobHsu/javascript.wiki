@@ -28,3 +28,28 @@ aMsg = [4: " action", 5: " page"];
 var sentence = aMsg.join(" ");
 ```
 action pageNo
+
+
+靜態方法與實體方法
+---
+```
+var Gadget = function(){}
+//一個靜態方法
+Gadget.isShiny = function(){
+    return "you bet";
+};
+//加在原型的一般方法
+Gadget.prototype.setPrice = function(price){
+    this.price = price;
+}
+//呼叫一個靜態方法
+Gadget.isShiny(); //"you bet"
+//建立一個實體然後呼叫
+var iphone = new  Gadget();
+iphone.setPrice(500);
+```
+試圖用靜態方法呼叫實體方法不行
+```
+typeof Gadget.setPrice;//"undefined"
+typeof iphone.isShiny; //"undefined"
+```
