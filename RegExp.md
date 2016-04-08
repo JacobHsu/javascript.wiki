@@ -77,3 +77,18 @@ function colorOfOurFlag(words) {
 
 }
 ```
+
+`new RegExp("/^(?:([A-Za-z]+):)?..",'g')`
+^ 定位點
+?: 表示本段落非記憶集結
+字尾詞?  表示該集結為選用集結
+
+global 旗標g //全域 比對多次 
+ignoreCase 旗標i //鈍感 忽略字元大小寫
+
+regexp.exec(string) //最強大最慢
+regexp.test(string) //最簡單最慢 勿與旗標g一併使用
+
+string.slice(string) //slice方法　藉由複製另一個string的某部分　而製造新字串
+string.substring(start,end) //與slice方法大致相同　但不會調整負值參數的問題　沒有使用substring的理由　請改用slice
+
