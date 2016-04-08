@@ -32,3 +32,15 @@ http://finance.yahoo.com/connection/currency-converter-cache?date= 201x0x0x
 ]
 }
 }
+
+
+
+### 為什麼objeect-to-number 一個空陣列會變數字0
+
+物件轉字串 依序找方法 tostring() ->valueOf()->TypeError   
+物件轉數字 依序找方法 valueOf() -> tostring()->TypeError   
+空陣列被轉成空字串 空字串轉成數字0  
+
+
+
++運算元 是字串運算元串接 加法只在兩個運算元都不像字串執行
