@@ -1,5 +1,20 @@
 ![js-array-operations](https://raw.githubusercontent.com/tooto1985/js-array-operations/master/main.jpg)
 
+
+arr.every(function(){});   
+arr.some(function(){});   
+arr.reduce(function(x,y){},0); //arr相加 相成 
+
+arr.pop() //移除並傳回最後一個
+arr.shift() //移除並傳回第一個 通常比pop慢很多
+arr.slice(start, end) //切片 製作一個淺層複本
+arr.splice (start,deleteCount,item) //接合 陣列中移除元素並用item取代
+
+arr.pop() //arr del  first   
+arr.shift() //arr del  last   
+
+大量片段組成字串 放進array再做join 會比用+運算子快
+
 [array.join(separator)](https://www.safaribooksonline.com/library/view/javascript-the-good/9780596517748/ch08.html)
 ```js
 var a = ['a', 'b', 'c'];
@@ -7,6 +22,23 @@ a.push('d');
 var c = a.join('');    // c is 'abcd';
 ```
 
+
+Arr to sting
+```
+function repeatString(str,n){
+	return new Array(n+1).join(str);
+}
+repeatString("Hi",5);//HiHiHiHiHi
+```
+
+
+Arr to sort (Array.prototype.sort)
+```
+arr= [13,24,51,3];
+arr.sort(function(a,b){
+	return a-b;
+}); //[3,13,24,51]
+```
 
 [sort by key](http://stackoverflow.com/questions/16607557/javascript-perform-join-on-value-in-object-array)  
 
