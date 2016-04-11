@@ -3,12 +3,12 @@
 
 arr.every(function(){});   
 arr.some(function(){});   
-arr.reduce(function(x,y){},0); //arr相加 相成 
+arr.reduce(function(x,y){},0); //arr相加 相成   
 
-arr.pop() //移除並傳回最後一個
-arr.shift() //移除並傳回第一個 通常比pop慢很多
-arr.slice(start, end) //切片 製作一個淺層複本
-arr.splice (start,deleteCount,item) //接合 陣列中移除元素並用item取代
+arr.pop() //移除並傳回最後一個  
+arr.shift() //移除並傳回第一個 通常比pop慢很多  
+arr.slice(start, end) //切片 製作一個淺層複本  
+arr.splice (start,deleteCount,item) //接合 陣列中移除元素並用item取代  
 
 arr.pop() //arr del  first   
 arr.shift() //arr del  last   
