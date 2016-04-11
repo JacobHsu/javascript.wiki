@@ -15,3 +15,8 @@ this
 沒調用對象就指向全局對象  
 用new構造就指向新對象  
 通過 apply 或 call 或 bind 來改變 this 的所指。  
+
+
+Conditional Operator
+---
+`!==` `===` 能夠辨別undefined 與 null
