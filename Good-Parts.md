@@ -1,3 +1,11 @@
+
+
+相等比较
+
+在 js 中，务必使用 `===` 三個等於號來比較對象，或者自定義方法來比較，不要使用 `==`。
+比如 var x = 31243; var y = '31243'，比較時，這麼做：`String(x) === String(y)`
+
+
 JSLint does not expect to see new Object (use {} instead).  
 
 JSLint does not expect to see new Array (use [] instead).  
