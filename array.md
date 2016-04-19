@@ -71,3 +71,15 @@ alert(arr[0][1]); // '01'
 alert(arr[1][1]); // '11'
 alert(arr[2][0]); // '20'
 ```
+
+```
+var aUsers = [];
+
+  socket.on('add user'
+        socket.username = oData.username;
+        socket.room = classID;
+        var aRoomUsers =   aUsers[socket.room] || [];
+        aRoomUsers.push(socket.username);
+        aUsers[socket.room] = aRoomUsers;
+
+```
