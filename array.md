@@ -83,3 +83,9 @@ var aUsers = [];
         aUsers[socket.room] = aRoomUsers;
 
 ```
+
+# delete
+```
+    var index = aArr.indexOf(socket.username);
+    aArr.splice(index, 1);
+```
