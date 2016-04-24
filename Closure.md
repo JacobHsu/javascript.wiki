@@ -17,3 +17,14 @@
 }());
 export.getUserId() //23492
 ```
+
+[Event](http://www.codeceo.com/article/javascript-zhuangbi-guide.html)  
+```
+foo.addEventListener('click', (function() {
+    var times = 0
+    return function() {
+        times++
+        console.log(times)
+    }
+})(), false)
+```
