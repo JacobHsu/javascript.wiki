@@ -1,7 +1,7 @@
 Object.prototype 是少數沒有原型的物件，它沒有繼承任何特性。(原型鏈乾淨)
 
-`console.log('xxx',odata); //[Object Object]`
-`console.log('oData); //{ acttion: 'dosomething' }`
+`console.log('xxx',odata); //[Object Object]`  
+`console.log('oData); //{ acttion: 'dosomething' }`  
 
 [Is an Object Empty?](https://bencollier.net/2011/04/javascript-is-an-object-empty/)  
 ```
