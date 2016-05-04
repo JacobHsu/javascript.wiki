@@ -3,6 +3,9 @@
 Examples
 ---
 
+`var ip_address = socket.handshake.address.match(/\d+.\d+.\d+.\d+/) || '';`  
+"::ffff:10.5.x.x" 10.5.x.x  
+
 ```js
 var pwd1 = 'ABC123AB';
 var pwd2 = 'ABC1'
