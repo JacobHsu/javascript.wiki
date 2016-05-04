@@ -3,6 +3,14 @@
 Examples
 ---
 
+[JavaScript String replace() Method](http://www.w3schools.com/jsref/jsref_replace.asp)
+```
+var str = "Mr Blue has a blue house and a blue car";
+var res = str.replace(/blue/g, "red");
+```
+Mr Blue has a red house and a red car
+
+**ip**  
 `var ip_address = socket.handshake.address.match(/\d+.\d+.\d+.\d+/) || '';`  
 "::ffff:10.5.x.x" 10.5.x.x  
 
@@ -94,4 +102,3 @@ regexp.test(string) //最簡單最慢 勿與旗標g一併使用
 
 string.slice(string) //slice方法　藉由複製另一個string的某部分　而製造新字串
 string.substring(start,end) //與slice方法大致相同　但不會調整負值參數的問題　沒有使用substring的理由　請改用slice
-
