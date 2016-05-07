@@ -1,3 +1,12 @@
+
+[如何獲得某個月的天數？](http://www.codeceo.com/article/javascript-date-guide.html)
+```js
+function getDays(year, month) {
+  return new Date(year, month + 1, 0).getDate();
+}
+```
+
+
 [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)  
 
 ```js
