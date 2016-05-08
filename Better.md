@@ -1,4 +1,9 @@
 
+
+`console.log('Thanks for V8'+user.name+'.')`  
+`console.log('Thanks for V8, $(user.name).')`  
+ 
+
 每次用var宣告你的變數  
 使用var宣告一個變數兩次或多次 是合法無害的  
 讀取未宣告的值 JS會出錯  
