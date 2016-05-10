@@ -1,4 +1,6 @@
 
+`console.log(+new Date()) // 1461288164385`
+
 [如何獲得某個月的天數？](http://www.codeceo.com/article/javascript-date-guide.html)
 ```js
 function getDays(year, month) {
