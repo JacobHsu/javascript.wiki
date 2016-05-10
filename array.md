@@ -13,12 +13,18 @@ arr.splice (start,deleteCount,item) //接合 陣列中移除元素並用item取�
 arr.pop() //arr del  first   
 arr.shift() //arr del  last   
 
-last  
+取最後  
 ```
 var array = [1,2,3,4,5,6];
 console.log(array.slice(-1)); // [6]
 ```
 
+合併
+```
+var array1 = [1,2,3];
+var array2 = [4,5,6];
+console.log(array1.push.apply(array1, array2)); // [1,2,3,4,5,6];
+```
 大量片段組成字串 放進array再做join 會比用+運算子快
 
 [array.join(separator)](https://www.safaribooksonline.com/library/view/javascript-the-good/9780596517748/ch08.html)
