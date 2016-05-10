@@ -89,3 +89,13 @@ var aUsers = [];
     var index = aArr.indexOf(socket.username);
     aArr.splice(index, 1);
 ```
+
+
+# Bettter
+
+`array.length`[在循環中緩存](http://www.codeceo.com/article/12-useful-javascript-tips.html)
+```
+for(var i = 0, length = array.length; i < length; i++) {
+    console.log(array[i]);
+}
+```
