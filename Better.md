@@ -1,5 +1,14 @@
 
 
+[12-useful-javascript-tips](http://www.codeceo.com/article/12-useful-javascript-tips.html)
+```
+if (conected) {
+    login();
+}
+```
+`conected && login();`
+
+
 `console.log('Thanks for V8'+user.name+'.')`  
 `console.log('Thanks for V8, $(user.name).')`  
  
