@@ -35,7 +35,7 @@ var arrayElements = [].slice.call(elements); // Now the NodeList is an array
 var arrayElements = Array.from(elements); // This is another way of converting NodeList 
 ```
 
-[洗牌](http://www.codeceo.com/article/12-useful-javascript-tips.html)
+[亂序](http://www.codeceo.com/article/12-useful-javascript-tips.html)
 ```
 var list = [1,2,3];
 console.log(list.sort(function() { Math.random() - 0.5 })); // [2,1,3]
