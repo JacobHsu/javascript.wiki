@@ -2,7 +2,12 @@
 
 Examples
 ---
-
+取得字串中的數字  
+```
+var text = "str9";
+text.match(/\d+/g)[0]
+```
+9
 [JavaScript String replace() Method](http://www.w3schools.com/jsref/jsref_replace.asp)
 ```
 var str = "Mr Blue has a blue house and a blue car";
