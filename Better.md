@@ -7,10 +7,6 @@ if (conected) {
 }
 ```
 `conected && login();`
-
-
-`console.log('Thanks for V8'+user.name+'.')`  
-`console.log('Thanks for V8, $(user.name).')`  
  
 
 每次用var宣告你的變數  
