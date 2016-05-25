@@ -34,7 +34,7 @@ console.log(array1.push.apply(array1, array2)); // [1,2,3,4,5,6];
 
 0:object  
 id:x  
-ip:"::ffff:10.5.89.61"  
+ip:"::ffff:10.5.89.1"  
 
 
 ```
@@ -46,7 +46,7 @@ ip:"::ffff:10.5.89.61"
 ```
 0:object  
 id:x  
-ip:"10.5.89.61"  
+ip:"10.5.89.1"  
 
 將`NodeList`轉換成數組
 ```
