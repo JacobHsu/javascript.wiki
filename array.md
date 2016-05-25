@@ -27,6 +27,26 @@ console.log(array1.push.apply(array1, array2)); // [1,2,3,4,5,6];
 ```
 只是將第一個第二個數組合併在一起，同時減少內存的使用
 
+轉換內容
+
+[Array.prototype.map()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+`arr = [object,object,object]`
+
+0:object  
+id:x  
+ip:"::ffff:10.5.89.61"  
+
+
+```
+     arr.map(function(obj){
+       var regex =  /\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b/;
+       obj.ip = regex.exec(obj.ip)[0];
+       return obj;
+    });
+```
+0:object  
+id:x  
+ip:"10.5.89.61"  
 
 將`NodeList`轉換成數組
 ```
