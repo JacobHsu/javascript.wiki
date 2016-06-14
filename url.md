@@ -2,3 +2,12 @@
 `window.location.hash`  
 
 `window.location.hash.substring(1)`  
+
+[Last segment of URL](http://stackoverflow.com/questions/4758103/last-segment-of-url)  
+
+```js
+var url = "http://mywebsite/folder/file";
+var array = url.split('/');
+
+var lastsegment = array[array.length-1];
+```
