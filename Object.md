@@ -1,3 +1,15 @@
+[JavaScript 創建對像模式與最佳實踐](http://www.codeceo.com/article/javascript-object-creation.html)  
+
+對象字面量 缺點：缺乏批量創建同類型對象的方法  
+工廠函數 缺點：它會導致內存膨脹  
+原型鏈 缺點：會導致重複  
+ES5 類 缺點：冗長又難看 實現繼承的時候會更冗長更難看  
+ES6 類 新語法來實現上述功能要簡潔得多  
+
+class語法大約比返回字面量的工廠函數快3倍。  
+
+
+
 Object.prototype 是少數沒有原型的物件，它沒有繼承任何特性。(原型鏈乾淨)
 
 `console.log('xxx',odata); //[Object Object]`  
