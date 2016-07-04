@@ -60,7 +60,7 @@ null是false家族的一員
 
 
 js 連結屬性的地方 所有用點的都可以中括號  
-`element['on'+type]`  
+`element['on'+type] handler;`  
 `element.onclick  === element['onclick']`  
 
 
