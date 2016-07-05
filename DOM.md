@@ -1,3 +1,5 @@
+[HTML 事件處理程序](http://wiki.jikexueyuan.com/project/brief-talk-js/event-handlers.html)  
+
 事件冒泡 逐級向上
 
 `event.stopPropagation()`  阻止事件冒泡  
