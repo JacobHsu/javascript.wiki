@@ -3,6 +3,13 @@
 `event.stopPropagation()`  阻止事件冒泡  
 `event.preventDefault()` 阻止默認行為  
 
+```
+stopPropagarion : function(event){
+  if(event.stopPropagation) //以屬性判斷
+     event.stopPropagation();
+ }
+```
+
 DOM中的事件對象  
 
 `type` 獲取事件類型  
