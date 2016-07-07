@@ -26,3 +26,24 @@ json string to object
 
 json object to string  
 `JSON.stringify(oData)`
+
+
+
+
+function(key,item) {
+```
+var param = {
+   'id': item.id,
+    key: item[cmd]
+}
+```
+Object {id: "5", key: "1"}
+
+
+```
+var param={};
+param['id'] = item.id;
+param[key] = item[cmd];
+```
+Object {id: "5", tureKeyName: "1"}
+
