@@ -42,3 +42,24 @@ cases[something]();
 以for 取代for in 取出的特性才會依正確順序排列
 
 ---
+
+
+[JavaScript中使用bind()方法让代码更干净](http://www.codeceo.com/article/javascript-bind-clean-code.html) 
+bind和callbacks  
+```js
+for(var i = 0;i < 10;i++){
+    (function(ii){
+        setTimeout(function(){
+            console.log(ii);
+        },1000);
+    })(i);
+```
+
+```js
+function consoleLog(i){
+  console.log(i);
+}
+for(var i = 0;i < 10;i++){
+    setTimeout(consoleLog.bind(this,i),1000);
+}
+```
