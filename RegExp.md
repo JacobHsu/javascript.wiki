@@ -1,3 +1,5 @@
+[Learn regular expressions in about 55 minutes](https://qntm.org/files/re/re.html)  
+
 [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 
 Examples
