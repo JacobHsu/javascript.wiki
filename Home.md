@@ -1,3 +1,5 @@
+[JavaScript: The Right Way](http://jstherightway.org/)  
+
 Welcome to the JavaScript wiki!
 
 JavaScript is a loosely typed dynamic-object language.  
