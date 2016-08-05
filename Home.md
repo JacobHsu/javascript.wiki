@@ -1,3 +1,8 @@
+# Style Guide
+
+[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)  
+
+
 [OverAPI](http://overapi.com/javascript)  
 [JavaScript: The Right Way](http://jstherightway.org/)  
 
