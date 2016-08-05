@@ -3,7 +3,7 @@
 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)  
 
 ### [Whitespace](https://github.com/airbnb/javascript#comments)  
-Use soft tabs set to 2 spaces. 
+Use soft tabs set to 2 spaces.   
 Place 1 space before the leading brace.   
 Place 1 space before the opening parenthesis in control statements (`if, while etc.`).   
 
