@@ -2,6 +2,23 @@
 
 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)  [tw](https://github.com/jigsawye/javascript) 
 
+
+### [types](https://github.com/jigsawye/javascript#types)  
+如果你需要可變動的參考，使用 `let` 代替 `var`
+```
+// bad
+var count = 1;
+if (true) {
+  count += 1;
+}
+
+// good, use the let.
+let count = 1;
+if (true) {
+  count += 1;
+}
+```
+
 ### [Whitespace](https://github.com/airbnb/javascript#comments)  
 Use soft tabs set to 2 spaces.   
 Place 1 space before the leading brace.   
