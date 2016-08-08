@@ -19,6 +19,24 @@ if (true) {
 }
 ```
 
+只在無效的鍵加上引號。
+
+```
+// bad
+const bad = {
+  'foo': 3,
+  'bar': 4,
+  'data-blah': 5,
+};
+
+// good
+const good = {
+  foo: 3,
+  bar: 4,
+  'data-blah': 5,
+};
+```
+
 ### [Whitespace](https://github.com/airbnb/javascript#comments)  
 Use soft tabs set to 2 spaces.   
 Place 1 space before the leading brace.   
