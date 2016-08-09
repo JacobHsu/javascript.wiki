@@ -1,5 +1,7 @@
-![js-array-operations](https://raw.githubusercontent.com/tooto1985/js-array-operations/master/main.jpg)
+![js-array-operations](https://raw.githubusercontent.com/tooto1985/js-array-operations/master/main.jpg)  
 
+
+[22-array-methods-of-javascript](http://www.codeceo.com/article/22-array-methods-of-javascript.html)  
 
 arr.every(function(){});   
 arr.some(function(){});   
