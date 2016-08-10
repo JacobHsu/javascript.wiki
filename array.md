@@ -150,3 +150,17 @@ for(var i = 0, length = array.length; i < length; i++) {
     console.log(array[i]);
 }
 ```
+
+
+
+使用陣列解構子  
+```
+const arr = [1, 2, 3, 4];
+
+// bad
+const first = arr[0];
+const second = arr[1];
+
+// good
+const [first, second] = arr;
+```
