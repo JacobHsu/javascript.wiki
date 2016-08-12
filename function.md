@@ -12,6 +12,24 @@ function foo() {
 }
 ```
 
+使用預設參數的語法，而不是變動函式的參數。
+
+```
+// really bad
+function handleThings(opts) {
+  // 不！我們不該變動函式的參數。
+  // Double bad: 如果 opt 是 false ，那們它就會被設定為一個物件，
+  // 或許你想要這麼做，但是這樣可能會造成一些 Bug。
+  opts = opts || {};
+  // ...
+}
+
+// good
+function handleThings(opts = {}) {
+  // ...
+}
+```
+
 嚴格模式
 ```
 function my(){
