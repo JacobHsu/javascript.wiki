@@ -55,6 +55,28 @@ const x = function () {};
 const y = function a() {};
 ```
 
+切勿重新賦值給參數
+> 將參數重新賦值可能導致意外的行為
+```
+// bad
+  function f1(a) {
+    a = 1;
+  }
+
+  function f2(a) {
+    if (!a) { a = 1; }
+  }
+
+  // good
+  function f3(a) {
+    const b = a || 1;
+  }
+
+  function f4(a = 1) {
+  }
+```
+
+
 嚴格模式
 ```
 function my(){
