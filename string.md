@@ -13,6 +13,18 @@ const errorMessage = 'This is a super long error that was thrown because ' +
   'of Batman. When you stop to think about how Batman had anything to do ' +
   'with this, you would get nowhere fast.';
 ```
+程式方式建構字串時，請使用模板字串而不是字串連接。
+```
+// bad
+function sayHi(name) {
+  return 'How are you, ' + name + '?';
+}
+// good
+function sayHi(name) {
+  return `How are you, ${name}?`;
+}
+```
+
 
 /**/YAHOO.Finance.CurrencyConverter.addConversionRates({
 "list" : { 
