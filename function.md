@@ -29,6 +29,20 @@ function handleThings(opts = {}) {
   // ...
 }
 ```
+永遠將預設參數放置於最後。
+
+```
+// bad
+function handleThings(opts = {}, name) {
+  // ...
+}
+
+// good
+function handleThings(name, opts = {}) {
+  // ...
+}
+```
+
 
 嚴格模式
 ```
