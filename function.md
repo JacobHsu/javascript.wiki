@@ -1,3 +1,17 @@
+
+使用函式宣告而不是函式表達式。
+
+函式宣告自身都會被提升，而函式表達式則只有參考會被提升。
+```
+// bad
+const foo = function () {
+};
+
+// good
+function foo() {
+}
+```
+
 嚴格模式
 ```
 function my(){
