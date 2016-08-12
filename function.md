@@ -42,7 +42,18 @@ function handleThings(name, opts = {}) {
   // ...
 }
 ```
+在函式的標示後放置空格。一致性較好
 
+```
+// bad
+const f = function(){};
+const g = function (){};
+const h = function() {};
+
+// good
+const x = function () {};
+const y = function a() {};
+```
 
 嚴格模式
 ```
