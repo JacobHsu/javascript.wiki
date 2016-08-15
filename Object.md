@@ -1,3 +1,21 @@
+只在無效的鍵加上引號。
+> 主觀上更容易閱讀。它會改善語法高亮，也能讓多數的 JS 引擎更容易最佳化。
+```
+// bad
+const bad = {
+  'foo': 3,
+  'bar': 4,
+  'data-blah': 5,
+};
+
+// good
+const good = {
+  foo: 3,
+  bar: 4,
+  'data-blah': 5,
+};
+```
+
 [JavaScript 創建對像模式與最佳實踐](http://www.codeceo.com/article/javascript-object-creation.html)  
 
 對象字面量 缺點：缺乏批量創建同類型對象的方法  
