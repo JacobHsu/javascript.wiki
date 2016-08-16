@@ -78,6 +78,38 @@ const y = function a() {};
 ```
 
 
+你必須使用函式表達式（或傳遞一個匿名函式）時，請使用箭頭函式的符號。
+
+```
+// bad
+[1, 2, 3].map(function (x) {
+  const y = x + 1;
+  return x * y;
+});
+
+// good
+[1, 2, 3].map((x) => {
+  const y = x + 1;
+  return x * y;
+});
+```
+
+如果表達式跨了多行，請將它們包在括號中增加可讀性。
+```
+// bad
+[1, 2, 3].map(number => 'As time went by, the string containing the ' +
+  `${number} became much longer. So we needed to break it over multiple ` +
+  'lines.'
+);
+
+// good
+[1, 2, 3].map(number => (
+  `As time went by, the string containing the ${number} became much ` +
+  'longer. So we needed to break it over multiple lines.'
+));
+```
+
+
 嚴格模式
 ```
 function my(){
