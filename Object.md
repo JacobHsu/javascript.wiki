@@ -89,3 +89,33 @@ iphone.setPrice(500);
 typeof Gadget.setPrice;//"undefined"
 typeof iphone.isShiny; //"undefined"
 ```
+
+
+# 參數傳遞中值和引用
+
+在js函數傳遞中，當基本類型（`number, string, boolean, null, undefined, symbol`）變量作為參數傳遞時，函數內部對參數的任何操作都不會改變變量的值。
+
+當`object`類型變量作為參數傳遞時，函數內部對參數的操作會影響變量的值，除非函數內部對參數重新賦值（任何類型的值）。
+
+```
+var obj = {};
+obj.inner = 10;
+
+var num = 10;
+
+function passingobject(myobj){
+  myobj.inner  = 1 + myobj.inner ; 
+}
+
+function passingvalue(myvalue){
+  myvalue = myvalue + 1;
+}
+
+console.log("before num = " + num);  // before num = 10
+passingvalue(num);
+console.log("after num = " + num);  // after num = 10
+
+console.log("before obj.inner = " + obj.inner); // before obj.inner = 10
+passingobject(obj); // after obj.inner = 11
+console.log("after obj.inner = " + obj.inner);
+```
