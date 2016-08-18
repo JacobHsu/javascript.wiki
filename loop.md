@@ -1,0 +1,25 @@
+Style Guide
+---
+不要使用迭代器。更好的做法是使用 JavaScript 的高階函式，像是 `map()` 及 `reduce()`，替代如 `for-of` 的迴圈語法。
+> 處理純函式的回傳值讓程式碼更易讀，勝過它所造成的函式副作用。
+
+```
+const numbers = [1, 2, 3, 4, 5];
+
+// bad
+let sum = 0;
+for (let num of numbers) {
+  sum += num;
+}
+
+sum === 15;
+
+// good
+let sum = 0;
+numbers.forEach(num => sum += num);
+sum === 15;
+
+// best (使用 javascript 的高階函式)
+const sum = numbers.reduce((total, num) => total + num, 0);
+sum === 15;
+```
