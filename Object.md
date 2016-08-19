@@ -17,6 +17,37 @@ const good = {
 };
 ```
 
+ 使用點 `. `來存取屬性。
+
+```
+const luke = {
+  jedi: true,
+  age: 28,
+};
+
+// bad
+const isJedi = luke['jedi'];
+
+// good
+const isJedi = luke.jedi;
+```
+
+需要帶參數存取屬性時請使用中括號 `[]`
+
+```
+const luke = {
+  jedi: true,
+  age: 28,
+};
+
+function getProp(prop) {
+  return luke[prop];
+}
+
+const isJedi = getProp('jedi');
+
+```
+
 [JavaScript 創建對像模式與最佳實踐](http://www.codeceo.com/article/javascript-object-creation.html)  
 
 對象字面量 缺點：缺乏批量創建同類型對象的方法  
