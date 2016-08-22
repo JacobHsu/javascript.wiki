@@ -4,7 +4,8 @@
 
 
 ### [types](https://github.com/jigsawye/javascript#types)  
-如果你需要可變動的參考，使用 `let` 代替 `var`
+如果你需要可變動的參考，使用 `let` 代替 `var`  
+> `var` 宣告可以被提升至該作用域的最頂層，但賦予的值並不會。
 ```
 // bad
 var count = 1;
@@ -17,6 +18,25 @@ let count = 1;
 if (true) {
   count += 1;
 }
+```
+
+將所有的 `const` 及 `let` 分組。
+> 當你需要根據之前已賦值的變數來賦值給未賦值變數時相當有幫助。
+
+```
+// bad
+let i;
+const items = getItems();
+let dragonball;
+const goSportsTeam = true;
+let len;
+
+// good
+const goSportsTeam = true;
+const items = getItems();
+let dragonball;
+let i;
+let length;
 ```
 
 只在無效的鍵加上引號。
