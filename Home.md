@@ -6,6 +6,7 @@
 ### [types](https://github.com/jigsawye/javascript#types)  
 如果你需要可變動的參考，使用 `let` 代替 `var`  
 > `var` 宣告可以被提升至該作用域的最頂層，但賦予的值並不會。  
+
 ```
 // bad
 var count = 1;
