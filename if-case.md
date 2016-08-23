@@ -1,0 +1,92 @@
+使用簡短的方式。
+
+```
+// bad
+if (name !== '') {
+  // ...stuff...
+}
+
+// good
+if (name) {
+  // ...stuff...
+}
+
+// bad
+if (collection.length > 0) {
+  // ...stuff...
+}
+
+// good
+if (collection.length) {
+  // ...stuff...
+}
+```
+
+若 `case` 與 `default`包含了宣告語法（例如：`let`、`const`、`function` 及 `class`）時使用大括號來建立區塊。
+
+```
+// bad
+  switch (foo) {
+    case 1:
+      let x = 1;
+      break;
+    case 2:
+      const y = 2;
+      break;
+    case 3:
+      function f() {}
+      break;
+    default:
+      class C {}
+  }
+
+  // good
+  switch (foo) {
+    case 1: {
+      let x = 1;
+      break;
+    }
+    case 2: {
+      const y = 2;
+      break;
+    }
+    case 3: {
+      function f() {}
+      break;
+    }
+    case 4:
+      bar();
+      break;
+    default: {
+      class C {}
+    }
+  }
+```
+
+不應該使用巢狀的三元運算子，且通常應該使用單行來表示。
+
+```
+// bad
+const foo = maybe1 > maybe2
+  ? "bar"
+  : value1 > value2 ? "baz" : null;
+
+// best
+const maybeNull = value1 > value2 ? 'baz' : null;
+
+const foo = maybe1 > maybe2 ? 'bar' : maybeNull;
+```
+
+避免不必要的三元運算子語法。
+
+```
+// bad
+const foo = a ? a : b;
+const bar = c ? true : false;
+const baz = c ? false : true;
+
+// good
+const foo = a || b;
+const bar = !!c;
+const baz = !c;
+```
