@@ -1,8 +1,21 @@
 Style Guide
 ---
+
+在開頭的宣告進行強制型別轉換
+```
+/ => this.reviewScore = 9;
+
+// bad
+const totalScore = this.reviewScore + '';
+
+// good
+const totalScore = String(this.reviewScore);
+```
+
 字串請使用單引號 `''`  
 注意：過度的長字串連接可能會影響效能。
 ```
+
 // bad
 const errorMessage = 'This is a super long error that was thrown because \
 of Batman. When you stop to think about how Batman had anything to do \
