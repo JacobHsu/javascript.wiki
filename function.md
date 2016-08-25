@@ -1,4 +1,39 @@
 
+使用駝峰式大小寫命名物件，函式及實例
+```
+// bad
+const OBJEcttsssss = {};
+const this_is_my_object = {};
+function c() {}
+
+// good
+const thisIsMyObject = {};
+function thisIsMyFunction() {}
+```
+
+使用帕斯卡命名法來命名建構子或類別。
+```
+// bad
+function user(options) {
+  this.name = options.name;
+}
+
+const bad = new user({
+  name: 'nope',
+});
+
+// good
+class User {
+  constructor(options) {
+    this.name = options.name;
+  }
+}
+
+const good = new User({
+  name: 'yup',
+});
+```
+
 使用函式宣告而不是函式表達式。
 
 函式宣告自身都會被提升，而函式表達式則只有參考會被提升。
