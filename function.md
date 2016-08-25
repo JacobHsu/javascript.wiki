@@ -34,6 +34,33 @@ const good = new User({
 });
 ```
 
+請別儲存 this 為參考。請使用箭頭函式或是 Function
+
+```
+// bad
+function foo() {
+  const self = this;
+  return function () {
+    console.log(self);
+  };
+}
+
+// bad
+function foo() {
+  const that = this;
+  return function () {
+    console.log(that);
+  };
+}
+
+// good
+function foo() {
+  return () => {
+    console.log(this);
+  };
+}
+```
+
 使用函式宣告而不是函式表達式。
 
 函式宣告自身都會被提升，而函式表達式則只有參考會被提升。
