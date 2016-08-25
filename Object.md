@@ -48,6 +48,50 @@ const isJedi = getProp('jedi');
 
 ```
 
+增加結尾的逗號：別懷疑
+> 這會讓 Git 的差異列表更乾淨。另外，Babel 轉譯器也會刪除結尾多餘的逗號
+
+```
+// bad - 不含多餘逗號的 git 差異列表
+const hero = {
+     firstName: 'Florence',
+-    lastName: 'Nightingale'
++    lastName: 'Nightingale',
++    inventorOf: ['coxcomb graph', 'modern nursing']
+};
+
+// good - 包含多餘逗號的 git 差異列表
+const hero = {
+     firstName: 'Florence',
+     lastName: 'Nightingale',
++    inventorOf: ['coxcomb chart', 'modern nursing'],
+};
+
+// bad
+const hero = {
+  firstName: 'Dana',
+  lastName: 'Scully'
+};
+
+const heroes = [
+  'Batman',
+  'Superman'
+];
+
+// good
+const hero = {
+  firstName: 'Dana',
+  lastName: 'Scully',
+};
+
+const heroes = [
+  'Batman',
+  'Superman',
+];
+```
+
+
+
 [JavaScript 創建對像模式與最佳實踐](http://www.codeceo.com/article/javascript-object-creation.html)  
 
 對象字面量 缺點：缺乏批量創建同類型對象的方法  
