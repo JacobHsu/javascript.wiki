@@ -261,8 +261,8 @@ var add = function(a,b){};// 函數表達式
 > 數學上，函數 f 的概念就是，對於輸入 x 產生一個輸出 `y = f(x)`。這便是一種最簡單的純函數。純函數的定義是，對於相同的輸入，永遠會得到相同的輸出，而且沒有任何可觀察的副作用，也不依賴外部環境的狀態。
 
 如在Javascript中對於數組的操作，有些是純的`Array.slice`，有些就不是純的`Array.splice`：
-`Array.slice` The slice() method returns a shallow copy of a portion of an array into a new array object.
-`Array.splice` The splice() method changes the content of an array by removing existing elements and/or adding new elements.
+The `slice()` method returns a shallow copy of a portion of an array into a new array object.
+The `splice()` method changes the content of an array by removing existing elements and/or adding new elements.
 
 ```
 var arr = [1,2,3,4,5];
