@@ -269,23 +269,49 @@ var arr = [1,2,3,4,5];
 
 // Array.slice是純函數，因為它沒有副作用，對於固定的輸入，輸出總是固定的
 // 很函數式
-xs.slice(0,3);
+arr.slice(0,3);
 //=> [1,2,3]
-xs.slice(0,3);
+arr.slice(0,3);
 //=> [1,2,3]
 
 // Array.slice是不純的,它有副作用,對於固定的輸入,輸出不是固定的
 // 這不函數式
-xs.splice(0,3);
+arr.splice(0,3);
 //=> [1,2,3]
-xs.splice(0,3);
+arr.splice(0,3);
 //=> [4,5]
-xs.splice(0,3);
+arr.splice(0,3);
 //=> []
+```
+
+為什麼函數式編程會排斥不純的函數呢？
+> 在不純的版本中，checkage 這個函數的行為不僅取決於輸入的參數 age，還取決於一個外部的變量 min，換句話說，這個函數的行為需要由外部的系統環境決定。對於大型系統來說，這種對於外部狀態的依賴是造成系統複雜性大大提高的主要原因。
+ 
+```
+//不纯的 系統複雜性大大提高
+var min = 18;
+var checkage = age => age > min; // function checkage (age) { return age > min }
+
+//纯的 擴展性比較差 curry可解
+var checkage = age => age > 18; // function checkage (age) { return age > 18 }
+```
+
+[優點] 純函數不僅可以有效降低系統的複雜度，還有可緩存性：
+
+```
+import _ from 'lodash';
+var sin = _.memorize(x => Math.sin(x));
+
+//第一次計算的時候會稍慢一點
+var a = sin(1);
+
+//第二次有了緩存，速度極快
+var b = sin(1);
 ```
 
 curry
 ---
+> 上例純的 checkage 把關鍵數字 18 硬編碼在函數內部，擴展性比較差，我們可以柯里化用優雅的函數式解決這種問題。
 
 函數柯里化(`curry`)的定義很簡單:傳遞給函數一部分參數來調用它,讓它返回一個函數去處理剩下的參數。
 比如對於加法函數 `var add = (x, y) =>　x + y` ，我們可以這樣進行curry：
@@ -306,3 +332,16 @@ var add200 = add(200);
 add2(2); // =>4
 add200(50); // =>250
 ```
+
+```
+var checkage = min => (age => age > min); 
+var checkage = function(min){
+    return function(age){
+        return age > min
+    }
+}
+
+var checkage18 = checkage(18); // age => age > min
+console.log( checkage18(20) ); // =>true 20>18
+```
+事實上柯里化是一種“預加載”函數的方法，通過傳遞較少的參數`只傳age不需傳min`，得到一個已經記住了這些參數的新函數`checkage18`，某種意義上講，這是一種對參數的“緩存”
