@@ -344,4 +344,6 @@ var checkage = function(min){
 var checkage18 = checkage(18); // age => age > min
 console.log( checkage18(20) ); // =>true 20>18
 ```
+
+以上利用了柯里化解決純函數擴展性較差的問題  
 事實上柯里化是一種“預加載”函數的方法，通過傳遞較少的參數`只傳age不需傳min`，得到一個已經記住了這些參數的新函數`checkage18`，某種意義上講，這是一種對參數的“緩存”
