@@ -254,3 +254,55 @@ var add = function(a,b){};// 函數表達式
 ```
 
 ```
+
+
+纯函数
+---
+> 數學上，函數 f 的概念就是，對於輸入 x 產生一個輸出 `y = f(x)`。這便是一種最簡單的純函數。純函數的定義是，對於相同的輸入，永遠會得到相同的輸出，而且沒有任何可觀察的副作用，也不依賴外部環境的狀態。
+
+如在Javascript中對於數組的操作，有些是純的`Array.slice`，有些就不是純的`Array.splice`：
+`Array.slice` The slice() method returns a shallow copy of a portion of an array into a new array object.
+`Array.splice` The splice() method changes the content of an array by removing existing elements and/or adding new elements.
+
+```
+var arr = [1,2,3,4,5];
+
+// Array.slice是純函數，因為它沒有副作用，對於固定的輸入，輸出總是固定的
+// 很函數式
+xs.slice(0,3);
+//=> [1,2,3]
+xs.slice(0,3);
+//=> [1,2,3]
+
+// Array.slice是不純的,它有副作用,對於固定的輸入,輸出不是固定的
+// 這不函數式
+xs.splice(0,3);
+//=> [1,2,3]
+xs.splice(0,3);
+//=> [4,5]
+xs.splice(0,3);
+//=> []
+```
+
+curry
+---
+
+函數柯里化(`curry`)的定義很簡單:傳遞給函數一部分參數來調用它,讓它返回一個函數去處理剩下的參數。
+比如對於加法函數 `var add = (x, y) =>　x + y` ，我們可以這樣進行curry：
+```
+//比較容易讀懂的ES5寫法
+var add = function(x){
+    return function(y){
+        return x + y
+    }
+}
+
+//ES6寫法，也是比較正統的函數式寫法
+var add = x => (y => x + y);
+
+var add2 = add(2);
+var add200 = add(200);
+
+add2(2); // =>4
+add200(50); // =>250
+```
