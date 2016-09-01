@@ -23,7 +23,8 @@ sum === 15;
 const sum = numbers.reduce((total, num) => total + num, 0);
 sum === 15;
 ```
-`array.reduce(function(total,currentValue,currentIndex,arr),initialValue)`  
+`array.reduce(function(total,currentValue,currentIndex,arr),initialValue)`    
+`reduce()`方法會由左至右的為陣列中的每個元素呼叫一次回呼函式，並將回呼函式的傳回值當作下一次呼叫回呼函式的參數傳入。  
 [Sum all the values of an array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)  
 ```
 var total = [0, 1, 2, 3].reduce(function(a, b) {
