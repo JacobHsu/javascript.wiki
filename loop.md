@@ -77,3 +77,11 @@ var doubles = numbers.map(function(num) {
 });
 // doubles is now [2, 8, 18]. numbers is still [1, 4, 9]
 ```
+
+```
+  var total = [  1, 2, 3, 4, 5, 6 ].map( 
+    (i) => tmpList.push({
+        text: 'Item ' + i,
+        value: i
+      }) );
+```
