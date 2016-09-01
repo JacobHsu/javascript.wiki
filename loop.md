@@ -35,3 +35,15 @@ var total = [0, 1, 2, 3].reduce(function(a, b) {
 ```
 var total = [ 0, 1, 2, 3 ].reduce( ( a, b) => a + b, 0 );
 ```
+
+[JavaScript Array reduce() Method](http://www.w3schools.com/jsref/jsref_reduce.asp)  
+```
+var numbers = [65, 44, 12, 4];
+
+function getSum(total, num) {
+    return total + num;
+}
+function myFunction(item) {
+    document.getElementById("demo").innerHTML = numbers.reduce(getSum);
+
+```
