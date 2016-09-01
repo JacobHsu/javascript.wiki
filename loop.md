@@ -31,3 +31,7 @@ var total = [0, 1, 2, 3].reduce(function(a, b) {
 }, 0);
 // total == 6
 ```
+
+```
+var total = [ 0, 1, 2, 3 ].reduce( ( acc, cur ) => acc + cur, 0 );
+```
