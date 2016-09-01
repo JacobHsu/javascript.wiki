@@ -23,7 +23,7 @@ sum === 15;
 const sum = numbers.reduce((total, num) => total + num, 0);
 sum === 15;
 ```
-
+`array.reduce(function(total,currentValue,currentIndex,arr),initialValue)`
 [Sum all the values of an array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)  
 ```
 var total = [0, 1, 2, 3].reduce(function(a, b) {
