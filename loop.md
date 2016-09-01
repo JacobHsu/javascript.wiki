@@ -20,7 +20,7 @@ numbers.forEach(num => sum += num);
 sum === 15;
 
 // best (使用 javascript 的高階函式)
-const sum = numbers.reduce((total, val) => total + val, 0);
+const sum = numbers.reduce((total, num) => total + num, 0);
 sum === 15;
 ```
 `array.reduce(function(total,currentValue,currentIndex,arr),initialValue)`  
