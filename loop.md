@@ -45,5 +45,6 @@ function getSum(total, num) {
 }
 function myFunction(item) {
     document.getElementById("demo").innerHTML = numbers.reduce(getSum);
+}
 
 ```
