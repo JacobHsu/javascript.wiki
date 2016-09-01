@@ -77,7 +77,7 @@ var doubles = numbers.map(function(num) {
 });
 // doubles is now [2, 8, 18]. numbers is still [1, 4, 9]
 ```
-
+有經過直譯器的最佳化，在執行時很接近C程式碼跑得速度，而for loop沒有經過最佳化  
 ```
   var total = [  1, 2, 3, 4, 5, 6 ].map( 
     (i) => tmpList.push({
