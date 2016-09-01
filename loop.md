@@ -48,3 +48,20 @@ function myFunction(item) {
 }
 
 ```
+
+```
+  for (let i = 1; i <= 6; i++){
+    tmpList.push({
+      text: 'Item ' + i,
+      value: i
+    });
+  }
+```
+
+```
+  var total = [  1, 2, 3, 4, 5, 6 ].reduce( 
+    (i) => tmpList.push({
+        text: 'Item ' + i,
+        value: i
+      }), 1 );
+```
