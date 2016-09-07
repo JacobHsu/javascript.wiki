@@ -243,6 +243,19 @@ console.log(num) // error
 var add = function(a,b){};// 函數表達式
 ```
 
+通過一個”()”來將聲明變成一個表達式
+```
+function abc() {
+  var a,b;
+}
+abc();
+
+//通過()直接調用前面的表達式，因此函數可以不必寫名字；
+(function (){
+  var a,b;
+})(); 
+```
+
 作用域 聲明寫在for裡面和外面其實是沒有差別的
 ```
 (function(){//變函數表達式 而非函數聲明
