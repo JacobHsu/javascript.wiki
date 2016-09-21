@@ -3,6 +3,11 @@
 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)  [tw](https://github.com/jigsawye/javascript) 
 
 
+# Hungarian notation
+
+int `i` float `fl` boolean `b` string `s` array `a` object `o` function `fn` regular expression `re`
+ 
+
 ### [types](https://github.com/jigsawye/javascript#types)  
 如果你需要可變動的參考，使用 `let` 代替 `var`  
 > `var` 宣告可以被提升至該作用域的最頂層，但賦予的值並不會。  
