@@ -190,3 +190,41 @@ const arr = [
 
 return arr;
 ```
+
+
+# 减少`if`的技巧
+
+`switch`  
+三元運算符替換  
+邏輯判斷改寫
+
+```
+if( bool ){
+    val = test()
+}
+
+bool && (val = test())
+
+if( !bool ){
+    val = test()
+}
+
+bool || (val = test())
+```
+
+對象屬性改寫  
+
+```
+if(result==1){
+    return 'one'
+}elseif(result=2){
+    return 'two'
+}elseif(result=3){
+    return 'three'
+}else{
+    return ''
+}
+// ->
+result_info = {1:'one',2:'two',3:'three'}
+return result_info[result] ? result_info[result] : ''
+```
