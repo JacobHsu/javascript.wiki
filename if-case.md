@@ -199,13 +199,13 @@ return arr;
 邏輯判斷改寫
 
 ```
-if(bool) {
+if (bool) {
     val = test()
 }
 
 bool && (val = test())
 
-if(!bool) {
+if (!bool) {
     val = test()
 }
 
@@ -215,13 +215,13 @@ bool || (val = test())
 對象屬性改寫  
 
 ```
-if(result==1){
+if (result==1) {
     return 'one'
-}elseif(result=2){
+} elseif(result=2) {
     return 'two'
-}elseif(result=3){
+} elseif(result=3) {
     return 'three'
-}else{
+} else {
     return ''
 }
 // ->
