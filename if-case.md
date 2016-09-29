@@ -199,13 +199,13 @@ return arr;
 邏輯判斷改寫
 
 ```
-if( bool ){
+if(bool) {
     val = test()
 }
 
 bool && (val = test())
 
-if( !bool ){
+if(!bool) {
     val = test()
 }
 
