@@ -1,0 +1,1 @@
+[palindrome](http://www.w3cplus.com/javascript/palindrome-check-in-javascript.html)  
