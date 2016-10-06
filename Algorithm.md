@@ -7,6 +7,5 @@ function palindrome(str) {
   var reverseStr = lowRegStr.split('').reverse().join('');
 
   return reverseStr === lowRegStr;
-  
 }
 ```
