@@ -3,6 +3,8 @@
 
 `window.location.hash.substring(1)`  
 
+```window.location.pathname.split('/').slice(-1)[0]```
+
 [Last segment of URL](http://stackoverflow.com/questions/4758103/last-segment-of-url)  
 
 ```js
