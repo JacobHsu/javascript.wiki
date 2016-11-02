@@ -164,3 +164,17 @@ const second = arr[1];
 // good
 const [first, second] = arr;
 ```
+
+Javascript array unique
+```
+var arr = [1, 2, 3, 5, 2, 8, 3, 2];
+
+function unique(arr) {
+    return arr.filter(function(item,index,a) {
+        return (index==a.indexOf(item));
+    });
+}
+
+console.log( unique(arr) );
+```
+
