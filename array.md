@@ -169,12 +169,9 @@ Javascript array unique
 ```
 var arr = [1, 2, 3, 5, 2, 8, 3, 2];
 
-function unique(arr) {
-    return arr.filter(function(item,index,a) {
-        return (index==a.indexOf(item));
-    });
-}
-
-console.log( unique(arr) );
+var uniqueArray = arr.filter(function(item, pos, self) {
+    return self.indexOf(item) == pos;
+})
+console.log(uniqueArray)
 ```
 
