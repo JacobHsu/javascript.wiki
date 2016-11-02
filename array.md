@@ -173,5 +173,7 @@ var uniqueArray = arr.filter(function(item, pos, self) {
     return self.indexOf(item) == pos;
 })
 console.log(uniqueArray)
+
+console.log( Array.from(new Set(arr))) //ES6
 ```
 
