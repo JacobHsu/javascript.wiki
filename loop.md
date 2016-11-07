@@ -1,3 +1,6 @@
+`// break jumps out of the loop`  
+`// continue moves back to the top`  
+
 Style Guide
 ---
 不要使用迭代器。更好的做法是使用 JavaScript 的高階函式，像是 `map()` 及 `reduce()`，替代如 `for-of` 的迴圈語法。
