@@ -1,3 +1,6 @@
+Document Object Model (DOM)
+> (web page) (peices) (agreed-upon set of terms)
+
 [HTML 事件處理程序](http://wiki.jikexueyuan.com/project/brief-talk-js/event-handlers.html)  
 
 事件冒泡 逐級向上
