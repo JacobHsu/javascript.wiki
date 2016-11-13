@@ -2,6 +2,10 @@
 
 timeline 可以檢測代碼中不需要的內存。
 
+Using JavaScript code checkers
+---
+[JSLint](https://www.jslint.com/): The JavaScript Code Quality Tool
+
 Editor
 ---
 [JS.do Online JavaScript Editor](https://js.do/)
