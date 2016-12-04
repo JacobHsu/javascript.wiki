@@ -135,3 +135,7 @@ regexp.test(string) //最簡單最慢 勿與旗標g一併使用
 
 string.slice(string) //slice方法　藉由複製另一個string的某部分　而製造新字串
 string.substring(start,end) //與slice方法大致相同　但不會調整負值參數的問題　沒有使用substring的理由　請改用slice
+
+
+`\s` 匹配任何空白字符，`\S` 匹配任何非空白字符。  
+使用 `/\S/g` 正則表達式在 `testString` 中查找非空白字符  
