@@ -85,3 +85,16 @@ http://finance.yahoo.com/connection/currency-converter-cache?date= 201x0x0x
 
 
 +運算元 是字串運算元串接 加法只在兩個運算元都不像字串執行
+
+
+如果字符串的長度比指定的參數num長，則把多餘的部分用`...`來表示  
+Truncate a string
+```
+function truncate(str, num) {
+  // Clear out that junk in your trunk
+  if (str.length <= num)
+    return str;
+  else
+    return str.slice(0, num > 3 ? num - 3 : num) + '...';
+}
+```
