@@ -29,3 +29,5 @@ var lastsegment = array[array.length-1];
   location.hash     // 含#之後所有字串　#achorAD(通常用於錨點)
 </script>
 ```
+
+`location.search.substring(1).split("&")`  
