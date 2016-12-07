@@ -88,7 +88,7 @@ http://finance.yahoo.com/connection/currency-converter-cache?date= 201x0x0x
 
 
 
-## Truncate a string
+## [Truncate a string](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Truncate-A-String)  
 > 如果字符串的長度比指定的參數num長，則把多餘的部分用`...`來表示  
 
 ```
