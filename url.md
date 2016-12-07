@@ -33,3 +33,4 @@ var lastsegment = array[array.length-1];
 `location.search.substring(1).split("&")`  
 
 `window.location = "/user/page";  `
+`window.location.pathname.split('/').slice(-1)[0];`
