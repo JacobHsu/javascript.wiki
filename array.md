@@ -179,6 +179,7 @@ console.log( Array.from(new Set(arr))) //ES6
 
 
 > 如果数组第一个字符串元素包含了第二个字符串元素的所有字符，函数返回true  
+
 https://repl.it/CLjU/31   
 ```
 function mutation(arr) {
