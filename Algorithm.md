@@ -21,5 +21,5 @@ titleCase("I'm a little tea pot");
 ```
 
 
-凱撒密碼Caesar cipher，移位密碼  
+凱撒密碼 [Caesar cipher](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Caesars-Cipher)，移位密碼  
 :rocket:  [Run Code](https://repl.it/CLjU/38)  
