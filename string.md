@@ -100,3 +100,7 @@ function truncate(str, num) {
     return str.slice(0, num > 3 ? num - 3 : num) + '...';
 }
 ```
+
+[Convert integer into its character equivalent in Javascript](http://stackoverflow.com/questions/3145030/convert-integer-into-its-character-equivalent-in-javascript)  
+`var chr = String.fromCharCode(97 + n); // where n is 0, 1, 2 ...`
+
