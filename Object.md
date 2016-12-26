@@ -194,3 +194,18 @@ console.log("before obj.inner = " + obj.inner); // before obj.inner = 10
 passingobject(obj); // after obj.inner = 11
 console.log("after obj.inner = " + obj.inner);
 ```
+
+
+Array
+===
+
+Object.keys()
+
+```js
+var arr = ['a', 'b', 'c'];
+console.log(Object.keys(arr)); // console: ['0', '1', '2']
+
+// array like object
+var obj = { 0: 'a', 1: 'b', 2: 'c' };
+console.log(Object.keys(obj)); // console: ['0', '1', '2']
+```
