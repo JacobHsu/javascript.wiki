@@ -223,3 +223,7 @@ diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]); // [4]
 
 [Array.prototype.filter()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 > filter() 方法，會建立一個在指定函數下，所有能通過該函數測試之元素的新陣列。
+
+```
+[12, 5, 8, 130, 44].filter(x => x >= 10); // [12, 130, 44]
+```
