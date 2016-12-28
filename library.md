@@ -2,6 +2,7 @@
 [D3.js](https://d3js.org/) - Data-Driven Documents  
 D3 is a JavaScript library for visualizing data with HTML, SVG, and CSS.  
 
+[crypto-js](https://github.com/brix/crypto-js) JavaScript library of crypto standards.  
 
 # D3.js
 
