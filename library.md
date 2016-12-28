@@ -3,6 +3,7 @@
 D3 is a JavaScript library for visualizing data with HTML, SVG, and CSS.  
 
 [crypto-js](https://github.com/brix/crypto-js) JavaScript library of crypto standards.  
+[JavaScript Crypto-JS 使用手册](https://blog.zhengxianjun.com/2015/05/javascript-crypto-js/)  
 
 # D3.js
 
