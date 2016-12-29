@@ -5,6 +5,10 @@ D3 is a JavaScript library for visualizing data with HTML, SVG, and CSS.
 [crypto-js](https://github.com/brix/crypto-js) JavaScript library of crypto standards.  
 [JavaScript Crypto-JS 使用手册](https://blog.zhengxianjun.com/2015/05/javascript-crypto-js/)  
 
+
+[Underscore.js](http://www.bootcss.com/p/underscore/) 
+> 是一个 JavaScript 工具库，它提供了一整套函数式编程的实用功能，但是没有扩展任何 JavaScript 内置对象。
+
 # D3.js
 
  [CSV 數據處理](http://www.oxxostudio.tw/articles/201501/svg-d3-13-csv.html)
