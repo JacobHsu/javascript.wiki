@@ -104,3 +104,19 @@ function truncate(str, num) {
 [Convert integer into its character equivalent in Javascript](http://stackoverflow.com/questions/3145030/convert-integer-into-its-character-equivalent-in-javascript)  
 `var chr = String.fromCharCode(97 + n); // where n is 0, 1, 2 ...`
 
+
+str.split('').map  
+```
+function fearNotLetter(str) {
+  var compare = str.charCodeAt(0), missing;
+
+  str.split('').map(function(letter,index) {
+      console.log(letter,index); // "a" 0 "b" 1 "c" 2 "e" 3
+  });
+
+  return missing;
+}             
+```                
+
+// test here
+fearNotLetter("abce");
