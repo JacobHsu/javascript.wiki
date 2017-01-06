@@ -239,7 +239,9 @@ function list() {
 var list1 = list(1, 2, [3,4]); // [1, 2, [3, 4]]
 ```
 
-[Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)  
+[Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce) 
+> The reduce() method applies a function against an accumulator and each value of the array (from left-to-right) to reduce it to a single value.
+ 
 ```js
 
 var list1 = [[0, 1], [2, 3], [4, 5]];
