@@ -246,3 +246,33 @@ var list1 = [[0, 1], [2, 3], [4, 5]];
 const flattened = arr => ( arr.reduce((a, b)=>{return a.concat(b instanceof Array ? flattened(b) : b)}, []) ); //ES6
 flattened(list1); // returns [0, 1, 2, 3, 4, 5]
 ```
+
+
+[Array.prototype.indexOf()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)  
+```js
+var a = [2, 9, 9]; 
+a.indexOf(2); // 0 
+a.indexOf(7); // -1
+
+if (a.indexOf(7) === -1) {
+  // element doesn't exist in array
+}
+```
+
+#### Sorted Union
+slice.call,  reduce, concat, filter, indexOf  
+```js
+function unite(arr1, arr2, arr3) {
+  //Convert the arguments object into an array
+  var args = [].slice.call(arguments);
+  var newArr = args.reduce(function(arrA,arrB){
+    //Apply filter to remove the duplicate elements in the array
+    return arrA.concat(arrB.filter(function(item){
+      return arrA.indexOf(item) === -1;
+    }));
+  });
+  return newArr;
+}
+
+unite([1, 3, 2], [5, 2, 1, 4], [2, 1]); // [1,3,2,5,4]
+```
