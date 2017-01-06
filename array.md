@@ -227,3 +227,22 @@ diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]); // [4]
 ```
 [12, 5, 8, 130, 44].filter(x => x >= 10); // [12, 130, 44]
 ```
+
+### Convert objects  to a new Array.
+
+[Array.prototype.slice.call(arguments)](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)  
+```js
+function list() {
+  return Array.prototype.slice.call(arguments);
+}
+
+var list1 = list(1, 2, [3,4]); // [1, 2, [3, 4]]
+```
+
+[Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)  
+```js
+
+var list1 = [[0, 1], [2, 3], [4, 5]];
+const flattened = arr => ( arr.reduce((a, b)=>{return a.concat(b instanceof Array ? flattened(b) : b)}, []) ); //ES6
+flattened(list1); // returns [0, 1, 2, 3, 4, 5]
+```
