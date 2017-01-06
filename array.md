@@ -233,7 +233,7 @@ diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]); // [4]
 [Array.prototype.slice.call(arguments)](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)  
 ```js
 function list() {
-  return Array.prototype.slice.call(arguments);
+  return Array.prototype.slice.call(arguments); //or [].slice.call(arguments)
 }
 
 var list1 = list(1, 2, [3,4]); // [1, 2, [3, 4]]
