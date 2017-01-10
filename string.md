@@ -128,7 +128,7 @@ fearNotLetter("abce");
 ```
 function spinalCase(str) {
   // --David St. Hubbins
-  return str.toLowerCase().split(' ').join('-');
+  return str.toLowerCase().split(/(?:_| )+/).join('-');
 }
 
 spinalCase('This Is Spinal Tap'); // "this-is-spinal-tap"
