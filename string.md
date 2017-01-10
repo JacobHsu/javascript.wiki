@@ -133,3 +133,5 @@ function spinalCase(str) {
 
 spinalCase('This Is Spinal Tap'); // "this-is-spinal-tap"
 ```
+
+`str.replace(/([a-z])([A-Z])/g, '$1 $2');` //ThisIs -> This is
