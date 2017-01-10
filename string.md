@@ -120,3 +120,16 @@ function fearNotLetter(str) {
 
 // test here
 fearNotLetter("abce");
+
+
+
+
+## Spinal Tap Case
+```
+function spinalCase(str) {
+  // --David St. Hubbins
+  return str.toLowerCase().split(' ').join('-');
+}
+
+spinalCase('This Is Spinal Tap'); // "this-is-spinal-tap"
+```
