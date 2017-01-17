@@ -23,3 +23,25 @@ titleCase("I'm a little tea pot");
 
 凱撒密碼 [Caesar cipher](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Caesars-Cipher)，移位密碼  
 :rocket:  [Run Code](https://repl.it/CLjU/38)  
+
+
+
+# [Binary Agents](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Binary-Agents)
+
+```
+function binaryAgent(str) {
+  var biString = str.split(' ');
+  var uniString =[];
+  for(i=0;i < biString.length;i++){
+   uniString.push(String.fromCharCode(parseInt(biString[i], 2)));
+  }
+  return uniString.join('');
+}
+```
+
+```
+function binaryAgent(str) {
+  var uniString =  str.split(' ').map( function(char){ return String.fromCharCode( parseInt(char, 2)); } ) ;
+  return uniString.join('');
+}
+```
