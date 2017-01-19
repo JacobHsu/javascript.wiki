@@ -5,6 +5,7 @@
 
 arr.every(function(){});   
 arr.some(function(){});   
+> 若是有任何一個元素測試通過，則立即返回true，不再對其他元素進行測試。
 arr.reduce(function(x,y){},0); //arr相加 相成   
 
 arr.pop() //移除並傳回最後一個  
