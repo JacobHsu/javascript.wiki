@@ -1,3 +1,5 @@
+> Don't Repeat Yourself
+
 `// break jumps out of the loop`  
 `// continue moves back to the top`  
 
