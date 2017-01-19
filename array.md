@@ -25,6 +25,7 @@ var arr = Array.from([1, 2, 3], x => x * 10);
 // arr[1] == 20;
 // arr[2] == 30;
 ```
+[Advanced Code Solution](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Arguments-Optional)  
 
 取最後  
 ```
