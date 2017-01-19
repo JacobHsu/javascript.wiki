@@ -17,6 +17,15 @@ arr.splice (start,deleteCount,item) //接合 陣列中移除元素並用item取�
 arr.pop() //arr del  first   
 arr.shift() //arr del  last   
 
+
+[Array.from()](https://msdn.microsoft.com/zh-tw/library/dn858230(v=vs.94).aspx)
+```
+var arr = Array.from([1, 2, 3], x => x * 10);
+// arr[0] == 10;
+// arr[1] == 20;
+// arr[2] == 30;
+```
+
 取最後  
 ```
 var array = [1,2,3,4,5,6];
