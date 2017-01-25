@@ -290,3 +290,32 @@ function unite(arr1, arr2, arr3) {
 
 unite([1, 3, 2], [5, 2, 1, 4], [2, 1]); // [1,3,2,5,4]
 ```
+
+```
+var arr1 = [1, 2, 3, 6];
+var arr2 = [5, 2, 1, 4];
+
+var uniqueArr = arr1.filter(
+    function(item){
+      return arr2.indexOf(item) === -1;
+    }
+ );
+console.log(uniqueArr); // [3,6]
+```
+
+Ref: [Algorithm Symmetric Difference](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Algorithm-Symmetric-Difference)
+
+array 移除重複
+```
+
+  function unique(arr) {
+      var res = [];
+      for (var i=0; i<arr.length; i++) {
+          if (res.indexOf(arr[i]) === -1) {
+              res.push(arr[i]);
+          }
+      }
+      return res;
+  }
+```
+
