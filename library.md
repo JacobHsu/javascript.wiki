@@ -20,4 +20,5 @@ D3 is a JavaScript library for visualizing data with HTML, SVG, and CSS.
 
 References
 ===
+[JavaScript开发的著名开源项目](http://www.ctolib.com/topics-107352.html)  
 [13个有趣的JavaScript和CSS库](http://www.helloweba.com/view-blog-405.html)  
