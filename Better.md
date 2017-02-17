@@ -6,6 +6,11 @@
   
 > 瀏覽器不保證文件加載的順序。所有主流瀏覽器之中，只有 Firefox 和 Opera 保證腳本按照您指定的順序執行。其他瀏覽器將按照服務器返回它們的次序下載並運行不同的代碼文件。您可以將下載操作串聯在一起以保證他們的次序 。  
 
+
+大型网页通常不采用 XHR 脚本注入技术。 `var xhr = new XMLHttpRequest(); `  
+> JavaScript 文件必须与页面放置在同一个域内，不能从 CDN 下载
+
+
 [12-useful-javascript-tips](http://www.codeceo.com/article/12-useful-javascript-tips.html)
 ```
 if (conected) {
