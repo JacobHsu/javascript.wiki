@@ -1,4 +1,5 @@
-由於腳本會阻塞頁面其他資源的下載，因此推薦將所有`<script>`標籤盡可能放到`<body>`標籤的底部，以盡量減少對整個頁面下載的影響。  
+優化 JavaScript 的首要規則：將腳本放在底部  
+> 由於腳本會阻塞頁面其他資源的下載，因此推薦將所有`<script>`標籤盡可能放到`<body>`標籤的底部，以盡量減少對整個頁面下載的影響。  
 
 [12-useful-javascript-tips](http://www.codeceo.com/article/12-useful-javascript-tips.html)
 ```
