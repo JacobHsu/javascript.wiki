@@ -1,3 +1,10 @@
+```
+echo "<script type='text/javascript'>
+   console.info('php_Controller');
+</script>";
+```
+
+
 [Passing PHP variables to JavaScript](http://second-cup-of-coffee.com/passing-php-variables-to-javascript/)  
 
 ```
