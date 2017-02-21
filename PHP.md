@@ -1,6 +1,7 @@
 ```
 echo "<script type='text/javascript'>
    console.info('php_Controller');
+   ga('send', 'event', '$activity', 'page', '');
 </script>";
 ```
 
