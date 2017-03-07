@@ -45,3 +45,17 @@ function binaryAgent(str) {
   return uniString.join('');
 }
 ```
+
+[Array.prototype.sort()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)   
+:rocket:[Algorithm Inventory Update](https://github.com/freeCodeCamp/freeCodeCamp/wiki/Algorithm-Inventory-Update)   
+```
+var curInv = [
+    [1, "Hair Pin"],
+    [5, "Microphone"]
+];
+    // 按貨物名稱的字母順序排列  比較函數
+    arr1.sort(function(currItem, nextItem) {
+     //Ternary function to avoid using if else 
+     return currItem[1] > nextItem[1] ? 1 : -1;
+    });
+```
