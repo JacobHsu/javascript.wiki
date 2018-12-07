@@ -1,5 +1,10 @@
 [Mozilla Developer Network](https://developer.mozilla.org/zh-TW/ )共享知識，成就 Open Web
 
+
+# concepts
+
+[33-js-concepts](https://github.com/leonardomso/33-js-concepts)
+
 # Style Guide
 
 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)  [tw](https://github.com/jigsawye/javascript) 
