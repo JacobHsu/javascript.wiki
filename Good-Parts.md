@@ -1,3 +1,9 @@
+JavaScript 沒有Class 是弱型別 區分大小寫
+JavaScript最重要的資料型別是物件
+物件是 名稱與值的群集 或是 字串對應至值的映射
+
+[var/let/const 作用域(Scope)](https://ithelp.ithome.com.tw/articles/10200107): 變數生存的空間
+能用 `const` 儘量用，可能要改值，就用 let ，最後才用 var
 
 
 相等比较
@@ -11,14 +17,12 @@ JSLint does not expect to see new Object (use {} instead).
 JSLint does not expect to see new Array (use [] instead).  
 
 
-JavaScript 沒有Class
-是弱型別 區分大小寫
+
 
 switch case匹配是由 === (嚴格等於) 並非 == 相等運算子
 do/while迴圈用到的機會比while少 因為需要迴圈主體至少執行一次的清況並不常見
 
-JavaScript最重要的資料型別是物件
-物件是 名稱與值的群集 或是 字串對應至值的映射
+
 
 方法(methods) 函式與物件結合
 
