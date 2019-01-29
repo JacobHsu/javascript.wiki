@@ -3,7 +3,7 @@ JavaScript最重要的資料型別是物件
 物件是 名稱與值的群集 或是 字串對應至值的映射
 
 [var/let/const 作用域(Scope)](https://ithelp.ithome.com.tw/articles/10200107): 變數生存的空間
-能用 `const` 儘量用，可能要改值，就用 let ，最後才用 var
+> 能用 `const` 儘量用，可能要改值，就用 let ，最後才用 var
 
 
 相等比较
